@@ -16,7 +16,8 @@ BlueGuardian Co is an Australian technology company established in 2024. We desi
 
 **Right to Own. Right to Repair.** Devices are designed to be user-serviceable where possible. We believe you should be able to maintain and understand the hardware you own.
 
-## Contact & Support
+## Links
 
+- **Shop:** [shop.blueguardian.co](https://shop.blueguardian.co)
 - **Support helpdesk:** [support@blueguardian.co](mailto:support@blueguardian.co)
 - **Public roadmap:** [youtrack.blueguardian.co](https://youtrack.blueguardian.co)
