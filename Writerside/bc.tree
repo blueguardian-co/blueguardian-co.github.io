@@ -4,12 +4,13 @@
 
 <instance-profile id="bc"
                  name="BlueGuardian Co"
-                 start-page="Home.md">
+                 start-page="blueguardian-co.md">
 
-    <toc-element topic="Home.md"/>
-    <toc-element toc-title="Products">
-        <toc-element topic="Tracker.md"/>
-        <toc-element topic="Unmanned-Systems.md"/>
-    </toc-element>
     <toc-element topic="blueguardian-co.md"/>
+    <toc-element topic="cerebralstratum.md">
+        <toc-element toc-title="Documentation" href="https://blueguardian.co/cerebralstratum"/>
+        <toc-element toc-title="Public Roadmap" href="https://youtrack.blueguardian.co"/>
+    </toc-element>
+    <toc-element topic="product-initiatives.md"/>
+    <toc-element topic="contact.md"/>
 </instance-profile>

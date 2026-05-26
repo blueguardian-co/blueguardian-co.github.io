@@ -6,5 +6,4 @@
                   name="Writerside_libraries" is-library="true">
 
     <toc-element topic="lib.md"/>
-    <toc-element topic="Home.md"/>
 </instance-profile>
